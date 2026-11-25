@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d111b">
+  <meta name="description" content="DASH 2027: Designing Adaptive Systems and Hardware for Irregular AI and Emerging Workloads, a workshop co-located with ASPLOS 2027.">
+  <title>DASH 2027 | ASPLOS Workshop</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="#home">DASH <span>2027</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#about">Overview</a><a href="#topics">Topics</a><a href="#cfp">Call for Papers</a><a href="#program">Program</a><a href="#dates">Dates</a><a href="#committee">Organizers</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <section class="hero" id="home" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow"><a href="https://www.asplos-conference.org/">ASPLOS 2027</a><span class="dot" aria-hidden="true"></span> First edition</p>
+        <h1 id="title"><span class="wordmark">DASH <span>2027</span></span><span class="full-title">Designing Adaptive Systems and Hardware for Irregular AI and Emerging Workloads</span></h1>
+        <p class="event-meta">Co-located with ASPLOS 2027 <span aria-hidden="true">·</span> April 11–12, 2027 (tentative)</p>
+        <a class="button" href="#cfp">Call for Papers <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg class="architecture" viewBox="0 0 520 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#8592b2" opacity=".22"/></pattern>
+            <radialGradient id="glow"><stop stop-color="#6761eb" stop-opacity=".15"/><stop offset="1" stop-color="#6761eb" stop-opacity="0"/></radialGradient>
+            <linearGradient id="signal" x1="65" y1="80" x2="480" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#7775f0"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+            <linearGradient id="node" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20233d"/><stop offset="1" stop-color="#101725"/></linearGradient>
+          </defs>
+          <rect x="1" y="1" width="518" height="408" rx="18" stroke="#253047" stroke-dasharray="3 7"/>
+          <rect x="13" y="13" width="494" height="384" fill="url(#grid)"/>
+          <ellipse cx="260" cy="205" rx="247" ry="202" fill="url(#glow)"/>
+          <g stroke="#29354e" stroke-width="1.2">
+            <path d="M75 112H124V78H181 M75 112H124V205H181 M75 205H181 M75 298H124V205H181 M75 298H124V332H181 M225 78H274V145H325 M225 78H274V266H325 M225 205H274V145H325 M225 205H274V266H325 M225 332H274V266H325 M225 332H274V145H325 M373 145H413V103H459 M373 145H413V205H459 M373 266H413V205H459 M373 266H413V307H459"/>
+            <path d="M203 100V183 M203 227V310 M349 169V242" stroke-dasharray="4 6"/>
+          </g>
+          <g stroke="url(#signal)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M75 112H124V205H181 M75 298H124V332H181 M225 205H274V145H325 M225 332H274V266H325 M373 145H413V103H459 M373 266H413V205H459"/>
+          </g>
+          <g fill="#101725" stroke="#59617f">
+            <rect x="47" y="98" width="28" height="28" rx="6"/><rect x="47" y="191" width="28" height="28" rx="6"/><rect x="47" y="284" width="28" height="28" rx="6"/>
+            <rect x="181" y="56" width="44" height="44" rx="8"/><rect x="181" y="183" width="44" height="44" rx="8" fill="#20213d" stroke="#9695fa"/><rect x="181" y="310" width="44" height="44" rx="8" fill="#20213d" stroke="#9695fa"/>
+            <rect x="325" y="121" width="48" height="48" rx="9" fill="#172b35" stroke="#58bcb9"/><rect x="325" y="242" width="48" height="48" rx="9" fill="#172b35" stroke="#58bcb9"/>
+            <rect x="459" y="89" width="28" height="28" rx="6" stroke="#5eead4"/><rect x="459" y="191" width="28" height="28" rx="6" stroke="#5eead4"/><rect x="459" y="293" width="28" height="28" rx="6"/>
+          </g>
+          <g stroke="#a0a5da" stroke-width="1.4" stroke-linecap="round"><path d="M55 112h12m-6-6v12 M55 205h12m-6-6v12 M55 298h12m-6-6v12 M193 78h20m-10-10v20 M193 205h20m-10-10v20 M193 332h20m-10-10v20"/></g>
+          <g fill="#5eead4"><circle cx="473" cy="103" r="4"/><circle cx="473" cy="205" r="4"/></g><circle cx="473" cy="307" r="4" fill="#59617f"/>
+          <g stroke="#75d5d0" stroke-width="1.2"><rect x="340" y="136" width="18" height="18" rx="3"/><path d="M345 131v5m8-5v5m-8 18v5m8-5v5m-18-18h5m-5 8h5m18-8h5m-5 8h5"/><rect x="340" y="257" width="18" height="18" rx="3"/><path d="M345 252v5m8-5v5m-8 18v5m8-5v5m-18-18h5m-5 8h5m18-8h5m-5 8h5"/></g>
+          <g font-family="monospace" font-size="9" letter-spacing="1.2" fill="#8894ae"><text x="27" y="35">INPUT</text><text x="178" y="35">ROUTING</text><text x="320" y="35">EXECUTION</text><text x="450" y="35">OUTPUT</text><text x="26" y="387">DYNAMIC EXECUTION GRAPH</text></g>
+          <g font-family="monospace" font-size="9" fill="#82cfc9"><circle cx="427" cy="383" r="3" fill="#5eead4"/><text x="438" y="387">ACTIVE</text></g>
+        </svg>
+      </div>
+    </section>
+    <section class="date-band" id="dates" aria-labelledby="dates-heading">
+      <div class="shell date-layout">
+        <div class="date-intro"><h2 id="dates-heading">Important dates</h2></div>
+        <div class="date-item"><span>Call for papers</span><strong>Late Nov 2026</strong></div>
+        <div class="date-item"><span>Paper submission</span><strong>Jan 22, 2027</strong></div>
+        <div class="date-item"><span>Author notification</span><strong>Feb 12, 2027</strong></div>
+        <div class="date-item"><span>Camera-ready</span><strong>Feb 26, 2027</strong></div>
+        <div class="date-item"><span>Workshop</span><strong>Apr 11–12, 2027</strong></div>
+      </div>
+      <div class="shell"><p class="date-note">All dates are tentative and anywhere on Earth (AoE).</p></div>
+    </section>
+    <section class="section overview" id="about">
+      <h2>Overview</h2>
+      <div class="prose"><p>Emerging AI and data-intensive workloads often have computational structures that are only partly determined before execution. Sparse AI, dynamic neural networks, mixture-of-experts inference, graph analytics, and adaptive scientific applications exhibit input-dependent control flow, evolving dependencies, irregular memory accesses, and uneven parallelism. Agentic AI introduces runtime-generated model and tool interactions, asynchronous dependencies, and changing context.</p><p>DASH focuses on execution mechanisms that let systems adapt to such variability: dynamic scheduling, adaptive load balancing, dataflow execution, irregular-memory support, heterogeneous resource management, and cooperation between hardware, compilers, and runtimes.</p></div>
+      <p class="key-question"><strong>Central question:</strong> When is adaptation worth its cost, after accounting for scheduling, synchronization, communication, and reconfiguration overheads?</p>
+    </section>
+    <section class="section" id="topics">
+      <h2>Topics of interest</h2>
+      <ul class="topics">
+        <li>
+          <h3>Irregular workloads and characterization</h3>
+          <ul class="sublist">
+            <li>Data-dependent control flow, dynamic dependencies, execution divergence, nonuniform parallelism, and irregular memory accesses.</li>
+            <li>Sparse linear algebra, graph analytics, dynamic neural networks, mixture-of-experts routing, and scientific computing.</li>
+            <li>Agentic AI workloads: runtime-generated task graphs, branching execution, model/tool interactions, and decomposition into inference, tool execution, communication, and state-management phases.</li>
+            <li>Workload profiling, execution traces, reproducible benchmarks, and cross-layer evaluation of irregularity, throughput, tail latency, utilization, energy, scalability, and adaptation overhead.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Architectures and memory systems for irregular execution</h3>
+          <ul class="sublist">
+            <li>Architectures supporting dynamic scheduling, dataflow execution, work stealing, adaptive load balancing, and fine-grained resource allocation.</li>
+            <li>Memory support for gather/scatter, pointer chasing, sparse data, and unpredictable data movement.</li>
+            <li>Heterogeneous execution across CPUs, GPUs, NPUs, FPGAs, CGRAs, and near-memory systems.</li>
+            <li>Precision-aware resource mapping when variable weight or activation precision changes execution.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Compilers, runtimes, and cross-layer evaluation</h3>
+          <ul class="sublist">
+            <li>Compiler and programming abstractions for irregular parallelism and dynamic task graphs.</li>
+            <li>Adaptive runtime scheduling and coordination of models, tools, and heterogeneous execution resources, including asynchronous dependencies, dynamic task placement, and context movement.</li>
+            <li>Hardware–software co-design of execution, memory, and resource management.</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+    <section class="section" id="cfp">
+      <h2>Call for Papers</h2>
+      <div class="prose"><p>We invite contributions on execution mechanisms for dynamic and irregular workloads, from hardware and architecture to system software. Research spanning the topics listed above is welcome.</p></div>
+      <div class="cfp-details"><div><h3>Submission guidelines</h3><p>Paper format, page limits, submission portal, and review policy will be announced once confirmed.</p></div><div><h3>Publication</h3><p>Proceedings arrangements are subject to confirmation. Further information will be provided in the final call for papers.</p></div></div>
+    </section>
+    <section class="section" id="program">
+      <h2>Program</h2>
+      <p class="prose">The workshop is planned as a full-day, in-person event combining two invited keynotes, peer-reviewed contributed presentations, a poster session, and a concluding moderated panel. The agenda below is tentative; speakers and session details will be announced.</p>
+      <table class="schedule agenda"><thead><tr><th scope="col">Time</th><th scope="col">Session</th></tr></thead><tbody>
+        <tr><th scope="row">09:00–09:15</th><td>Welcome and motivation</td></tr>
+        <tr class="keynote"><th scope="row">09:15–10:00</th><td>Keynote I — Adaptive Architectures</td></tr>
+        <tr><th scope="row">10:00–10:45</th><td>Session I — Characterization</td></tr>
+        <tr class="break"><th scope="row">10:45–11:00</th><td>Coffee break</td></tr>
+        <tr><th scope="row">11:00–12:15</th><td>Session II — Scheduling and Execution</td></tr>
+        <tr class="break"><th scope="row">12:15–13:15</th><td>Lunch</td></tr>
+        <tr class="keynote"><th scope="row">13:15–14:00</th><td>Keynote II — Irregular AI Execution</td></tr>
+        <tr><th scope="row">14:00–15:15</th><td>Session III — Architectures and Memory</td></tr>
+        <tr class="poster"><th scope="row">15:15–15:45</th><td>Extended break and poster session</td></tr>
+        <tr><th scope="row">15:45–16:15</th><td>Session IV — Compilers and Runtimes</td></tr>
+        <tr class="panel"><th scope="row">16:15–17:00</th><td>Panel — When Is Adaptation Worth Its Cost?</td></tr>
+      </tbody></table>
+    </section>
+    <section class="section" id="committee">
+      <h2>Organizing committee</h2>
+      <!-- Replace each placeholder with an approved local portrait, e.g. <img class="avatar" src="assets/name.jpg" alt="">. -->
+      <ul class="people">
+        <li><div class="avatar" aria-hidden="true">SC</div><div><h3>Stefano Corda</h3><p>Huawei Technologies Switzerland AG</p></div></li>
+        <li><div class="avatar" aria-hidden="true">HC</div><div><h3>Henk Corporaal</h3><p>Eindhoven University of Technology</p></div></li>
+        <li><div class="avatar" aria-hidden="true">AK</div><div><h3>Akash Kumar</h3><p>Ruhr University Bochum</p></div></li>
+        <li><div class="avatar" aria-hidden="true">DS</div><div><h3>Dimitrios Soudris</h3><p>National Technical University of Athens</p></div></li>
+        <li><div class="avatar" aria-hidden="true">MV</div><div><h3>Marian Verhelst</h3><p>KU Leuven and imec</p></div></li>
+        <li><div class="avatar" aria-hidden="true">GA</div><div><h3>Gianni Antichi</h3><p>Politecnico di Milano</p></div></li>
+        <li><div class="avatar" aria-hidden="true">ZL</div><div><h3>Zheng Li</h3><p>Huawei Europe, France</p></div></li>
+      </ul>
+      <div class="pc"><h3>Technical program committee</h3><p>To be announced.</p></div>
+    </section>
+    <section class="section" id="contact"><h2>Contact and venue</h2><p>DASH 2027 will be held in person at the ASPLOS 2027 venue; the specific room will be announced. Contact details will follow. For conference information, visit the <a class="inline-link" href="https://www.asplos-conference.org/">ASPLOS website</a>.</p></section>
+  </main>
+  <footer class="footer"><div class="shell footer-layout"><span>DASH 2027 · ASPLOS Workshop</span><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
